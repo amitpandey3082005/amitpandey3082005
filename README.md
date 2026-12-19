@@ -1,4 +1,4 @@
-# Amit Pandey | Java, DSA & Web Technology
+# Amit Pandey | MCA Student | Java (DSA) & Web Development
 <p align="center">
   <img width="30%" src="amt.png" alt="Typing SVG" />
 </p>
@@ -6,13 +6,13 @@
 ---
 
 ### 🎓 Professional Profile
-- 🏫 **First Year MCA Student** at **Galgotias University** (Batch 2026-2028).
-- 🎓 **BCA Graduate** from **Shibli National College, Azamgarh** (Batch 2023-2026).
-- 🏆 Maintained a strong academic record with a **CGPA of 8.8** in graduation.
-- 🚀 **Aspiring Software Developer** with a deep passion for backend architecture and core problem-solving.
-- 🌱 **Continuous Learning:** Enhancing my skills in **Data Structures & Algorithms (DSA)** and **Communication Skills**.
-- 👯 **Open Source:** Looking to collaborate on Java and Web-based open-source projects.
-- 💻 Currently specializing in **Java Development** and building scalable solutions.
+-  **First Year MCA Student** at **Galgotias University** (Batch 2026-2028).
+-  **BCA Graduate** from **Shibli National College, Azamgarh** (Batch 2023-2026).
+-  Maintained a strong academic record with a **CGPA of 8.8** in graduation.
+-  **Aspiring Software Developer** with a deep passion for backend architecture and core problem-solving.
+-  **Continuous Learning:** Enhancing my skills in **Data Structures & Algorithms (DSA)** and **Communication Skills**.
+-  **Open Source:** Looking to collaborate on Java and Web-based open-source projects.
+-  Currently specializing in **Java Development** and building scalable solutions.
 
 ---
 
